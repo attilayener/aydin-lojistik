@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aydın Lojistik — Memnuniyet Taşır | K1 & TİO Belgeli Nakliyat</title>
+  <meta name="description" content="Aydın Nakliyat Lojistik: Karadeniz'den Türkiye'nin her noktasına K1 ve TİO belgeli, sigortalı, zamanında taşımacılık. Evden eve, ofis, parça eşya, konteyner ve depolama hizmetleri.">
+  <meta property="og:title" content="Aydın Lojistik — Memnuniyet Taşır">
+  <meta property="og:description" content="Karadeniz bölgesi uzmanı, K1 & TİO belgeli güvenli taşımacılık.">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230B0F1A'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='%23F59E0B' font-family='Arial' font-weight='bold'>A</text></svg>">
+</head>
+<body>
+
+  <!-- ═══════════ PRELOADER ═══════════ -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <svg class="preloader-route" viewBox="0 0 320 90" fill="none">
+        <path class="pl-track" d="M10 70 C 70 70, 90 20, 160 20 C 230 20, 250 70, 310 70" stroke="rgba(245,158,11,.18)" stroke-width="2"/>
+        <path class="pl-line"  d="M10 70 C 70 70, 90 20, 160 20 C 230 20, 250 70, 310 70" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+        <circle class="pl-dot pl-dot-a" cx="10" cy="70" r="5" fill="#F59E0B"/>
+        <circle class="pl-dot pl-dot-b" cx="310" cy="70" r="5" fill="#22D3EE"/>
+      </svg>
+      <div class="preloader-brand">
+        <span class="pl-word">AYDIN</span>
+        <span class="pl-word pl-word--amber">LOJİSTİK</span>
+      </div>
+      <div class="preloader-meter">
+        <span class="preloader-percent" id="plPercent">0</span><span class="pl-meter-unit">%</span>
+      </div>
+      <p class="preloader-tag">YÜK HAZIRLANIYOR…</p>
+    </div>
+  </div>
+
+  <!-- ═══════════ NAV ═══════════ -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="brand" data-nav>
+        <svg class="brand-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <rect x="3" y="14" width="24" height="18" rx="3" fill="#F59E0B"/>
+          <path d="M27 20h9l7 8v4h-16V20z" fill="#FB923C"/>
+          <circle cx="12" cy="34" r="4.5" fill="#0B0F1A" stroke="#F59E0B" stroke-width="2.5"/>
+          <circle cx="35" cy="34" r="4.5" fill="#0B0F1A" stroke="#F59E0B" stroke-width="2.5"/>
+        </svg>
+        <span class="brand-text">AYDIN<em>LOJİSTİK</em></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#hizmetler" data-nav>Hizmetler</a>
+        <a href="#surec" data-nav>Süreç</a>
+        <a href="#bolgeler" data-nav>Bölgeler</a>
+        <a href="#referanslar" data-nav>Referanslar</a>
+        <a href="#blog" data-nav>Blog</a>
+        <a href="#iletisim" data-nav>İletişim</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="tel:05424559706" class="btn btn--small btn--ghost nav-phone">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+          0542 455 97 06
+        </a>
+        <a href="#iletisim" class="btn btn--small btn--solid" data-nav>Teklif Al</a>
+        <button class="burger" id="burger" aria-label="Menü" aria-expanded="false"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav>
+      <a href="#hizmetler" data-nav>Hizmetler</a>
+      <a href="#surec" data-nav>Süreç</a>
+      <a href="#bolgeler" data-nav>Bölgeler</a>
+      <a href="#referanslar" data-nav>Referanslar</a>
+      <a href="#blog" data-nav>Blog</a>
+      <a href="#iletisim" data-nav>İletişim</a>
+    </nav>
+    <div class="mobile-menu-cta">
+      <a href="tel:05424559706" class="btn btn--solid">0542 455 97 06</a>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- ═══════════ HERO ═══════════ -->
+    <section class="hero" id="hero">
+      <div class="hero-glow hero-glow--a" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow--b" aria-hidden="true"></div>
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="hero-badge" data-hero="badge">
+            <span class="hero-badge-dot"></span>
+            K1 & TİO Belgeli Yetkili Taşımacılık
+          </div>
+          <h1 class="hero-title" id="heroTitle">
+            <span class="hero-line" data-split>Memnuniyet</span>
+            <span class="hero-line hero-line--amber" data-split>Taşır<span class="hero-cursor">.</span></span>
+          </h1>
+          <p class="hero-sub" data-hero="sub">
+            Karadeniz'den Türkiye'nin her noktasına. Eşyalarınız özenle paketlenir,
+            sigortalı araçlarla taşınır, tam zamanında teslim edilir.
+          </p>
+          <div class="hero-cta" data-hero="cta">
+            <a href="#iletisim" class="btn btn--solid btn--big" data-nav data-magnetic>Hemen İletişime Geç</a>
+            <a href="#hizmetler" class="btn btn--ghost btn--big" data-nav data-magnetic>Hizmetlerimizi Gör</a>
+          </div>
+          <div class="hero-mini-stats" data-hero="mini">
+            <div><strong>%99</strong><span>Zamanında Teslim</span></div>
+            <div><strong>5</strong><span>Depo Merkezi</span></div>
+            <div><strong>7/24</strong><span>Takip & Destek</span></div>
+          </div>
+        </div>
+
+        <div class="hero-map" data-hero="map">
+          <div class="map-frame">
+            <div class="map-frame-head">
+              <span class="map-dot"></span><span class="map-dot"></span><span class="map-dot"></span>
+              <span class="map-frame-title">CANLI LOJİSTİK AĞI — TR</span>
+            </div>
+            <svg class="tr-map" id="heroMap" viewBox="0 0 1000 340" fill="none" aria-label="Türkiye taşımacılık ağı haritası">
+              <defs>
+                <radialGradient id="glowAmber" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#F59E0B" stop-opacity=".55"/>
+                  <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+              <!-- Türkiye silueti -->
+              <path class="tr-outline" d="M 60 78 C 90 62 120 58 150 66 C 170 72 180 60 205 62 C 240 66 260 52 300 56 C 340 60 370 40 410 38 C 400 48 420 22 455 26 C 490 30 505 52 545 58 C 585 66 620 58 660 60 C 720 64 780 78 840 92 C 880 100 915 96 935 104 C 955 130 945 160 935 190 C 925 215 915 225 935 240 C 955 255 945 275 920 268 C 895 260 870 250 845 252 C 800 256 770 250 735 246 C 700 242 670 240 640 238 C 625 252 615 262 600 258 C 585 252 570 250 550 258 C 520 268 500 282 480 298 C 465 310 445 302 430 292 C 410 280 390 282 370 288 C 345 296 325 302 305 308 C 295 295 288 278 278 262 C 268 246 258 252 250 240 C 240 226 232 232 224 218 C 214 202 205 208 196 196 C 185 182 172 172 162 160 C 150 146 142 140 132 126 C 120 112 112 118 104 108 C 92 96 78 88 60 78 Z"
+                    stroke="rgba(231,236,245,.22)" stroke-width="2"/>
+              <!-- izgara noktaları -->
+              <g class="tr-dots" id="trDots"></g>
+              <!-- rota -->
+              <path id="routeTrack" class="route-track" d="M 560 62 C 520 95 480 120 430 150 C 380 180 260 150 150 100" stroke="rgba(245,158,11,.15)" stroke-width="2.5"/>
+              <path id="routeLine" class="route-line" d="M 560 62 C 520 95 480 120 430 150 C 380 180 260 150 150 100" stroke="url(#routeGrad)" stroke-width="3.5" stroke-linecap="round"/>
+              <path id="routeDash" class="route-dash" d="M 560 62 C 520 95 480 120 430 150 C 380 180 260 150 150 100" stroke="#F59E0B" stroke-width="2" stroke-dasharray="6 14"/>
+              <defs>
+                <linearGradient id="routeGrad" x1="560" y1="62" x2="150" y2="100" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#22D3EE"/><stop offset="1" stop-color="#F59E0B"/>
+                </linearGradient>
+              </defs>
+              <!-- şehir noktaları -->
+              <g id="cityDots">
+                <circle class="city city--big" data-city="SAMSUN" cx="560" cy="62" r="7" fill="#F59E0B"/>
+                <circle class="city" data-city="ORDU" cx="618" cy="70" r="5" fill="#22D3EE"/>
+                <circle class="city" data-city="TRABZON" cx="700" cy="72" r="5" fill="#22D3EE"/>
+                <circle class="city city--big" data-city="İSTANBUL" cx="150" cy="100" r="7" fill="#22D3EE"/>
+                <circle class="city city--big" data-city="ANKARA" cx="430" cy="150" r="6" fill="#F59E0B"/>
+                <circle class="city" data-city="İZMİR" cx="185" cy="205" r="5" fill="#22D3EE"/>
+                <circle class="city" data-city="ANTALYA" cx="465" cy="275" r="5" fill="#22D3EE"/>
+                <circle class="city" data-city="ADANA" cx="640" cy="225" r="5" fill="#22D3EE"/>
+              </g>
+              <g id="cityLabels" class="city-labels"></g>
+              <!-- tır -->
+              <g id="heroTruck" class="hero-truck" opacity="0">
+                <circle r="26" fill="url(#glowAmber)"/>
+                <g transform="translate(-16,-11)">
+                  <rect x="0" y="4" width="20" height="12" rx="2" fill="#F59E0B"/>
+                  <path d="M20 8h8l5 5v3h-13V8z" fill="#FB923C"/>
+                  <rect x="3" y="0" width="7" height="4" rx="1" fill="#FBBF24"/>
+                  <circle cx="6" cy="17" r="3.4" fill="#0B0F1A" stroke="#E7ECF5" stroke-width="1.6"/>
+                  <circle cx="23" cy="17" r="3.4" fill="#0B0F1A" stroke="#E7ECF5" stroke-width="1.6"/>
+                </g>
+              </g>
+            </svg>
+            <div class="map-legend">
+              <span><i class="lg lg--amber"></i>Merkez / Depo</span>
+              <span><i class="lg lg--cyan"></i>Hizmet Noktası</span>
+              <span><i class="lg lg--route"></i>Aktif Rota</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-hint" data-hero="hint">
+        <span class="scroll-hint-line"></span>
+        <span class="scroll-hint-text">KAYDIR</span>
+      </div>
+    </section>
+
+    <!-- ═══════════ ŞERİT (MARQUEE) ═══════════ -->
+    <div class="strip" aria-hidden="true">
+      <div class="strip-track" id="strip1"></div>
+    </div>
+
+    <!-- ═══════════ HİZMETLER ═══════════ -->
+    <section class="section services" id="hizmetler">
+      <div class="section-head">
+        <span class="section-tag" data-reveal>/// UZMANLIK ALANLARIMIZ</span>
+        <h2 class="section-title" data-split>Profesyonel Lojistik <em>Hizmetlerimiz</em></h2>
+        <p class="section-sub" data-reveal>Her yük bizim için özel planlanır. Farklı ihtiyaçlara tek merkezden çözüm.</p>
+      </div>
+      <div class="services-grid" id="servicesGrid"></div>
+    </section>
+
+    <!-- ═══════════ SÜREÇ (SCROLL HİKAYESİ) ═══════════ -->
+    <section class="section process" id="surec">
+      <div class="section-head">
+        <span class="section-tag" data-reveal>/// TAŞIMA SÜRECİMİZ</span>
+        <h2 class="section-title" data-split>Yolculuk 4 Adımda <em>Tamamlanır</em></h2>
+        <p class="section-sub" data-reveal>Tüm süreçler önceden planlanır, siz sadece sonucu takip edersiniz. Ek ücret yok, belirsizlik yok.</p>
+      </div>
+      <div class="process-road" id="processRoad">
+        <svg class="process-route" viewBox="0 0 60 1600" preserveAspectRatio="none" aria-hidden="true">
+          <path class="pr-track" d="M30 0 V1600" stroke="rgba(245,158,11,.12)" stroke-width="4"/>
+          <path class="pr-line" id="processLine" d="M30 0 V1600" stroke="#F59E0B" stroke-width="4" stroke-dasharray="1600" stroke-dashoffset="1600"/>
+        </svg>
+        <svg class="process-truck" id="processTruck" viewBox="-20 -20 52 46" aria-hidden="true">
+          <g transform="translate(-14,-10)">
+            <rect x="0" y="4" width="18" height="11" rx="2" fill="#F59E0B"/>
+            <path d="M18 8h7l5 5v2h-12V8z" fill="#FB923C"/>
+            <circle cx="5" cy="16" r="3" fill="#0B0F1A" stroke="#E7ECF5" stroke-width="1.5"/>
+            <circle cx="20" cy="16" r="3" fill="#0B0F1A" stroke="#E7ECF5" stroke-width="1.5"/>
+          </g>
+        </svg>
+        <ol class="process-steps" id="processSteps"></ol>
+      </div>
+    </section>
+
+    <!-- ═══════════ İSTATİSTİKLER ═══════════ -->
+    <section class="stats" id="stats">
+      <div class="stats-scanline" aria-hidden="true"></div>
+      <div class="section-head">
+        <span class="section-tag" data-reveal>/// TELEMETRİ</span>
+        <h2 class="section-title" data-split>Rakamlarla <em>Aydın Lojistik</em></h2>
+      </div>
+      <div class="stats-grid" id="statsGrid"></div>
+    </section>
+
+    <!-- ═══════════ HİZMET BÖLGELERİ ═══════════ -->
+    <section class="section regions" id="bolgeler">
+      <div class="section-head">
+        <span class="section-tag" data-reveal>/// HİZMET VERDİĞİMİZ BÖLGELER</span>
+        <h2 class="section-title" data-split>Karadeniz'den <em>Türkiye'ye</em></h2>
+        <p class="section-sub" data-reveal>İstanbul (Anadolu + Avrupa), İzmir, Ankara, Samsun ve Ordu'daki depolarımızla bölgesel güç, ulusal hedef.</p>
+      </div>
+      <div class="regions-wrap" data-reveal>
+        <svg class="tr-map regions-map" id="regionsMap" viewBox="0 0 1000 340" fill="none" aria-label="Hizmet bölgeleri haritası">
+          <path class="tr-outline" d="M 60 78 C 90 62 120 58 150 66 C 170 72 180 60 205 62 C 240 66 260 52 300 56 C 340 60 370 40 410 38 C 400 48 420 22 455 26 C 490 30 505 52 545 58 C 585 66 620 58 660 60 C 720 64 780 78 840 92 C 880 100 915 96 935 104 C 955 130 945 160 935 190 C 925 215 915 225 935 240 C 955 255 945 275 920 268 C 895 260 870 250 845 252 C 800 256 770 250 735 246 C 700 242 670 240 640 238 C 625 252 615 262 600 258 C 585 252 570 250 550 258 C 520 268 500 282 480 298 C 465 310 445 302 430 292 C 410 280 390 282 370 288 C 345 296 325 302 305 308 C 295 295 288 278 278 262 C 268 246 258 252 250 240 C 240 226 232 232 224 218 C 214 202 205 208 196 196 C 185 182 172 172 162 160 C 150 146 142 140 132 126 C 120 112 112 118 104 108 C 92 96 78 88 60 78 Z"
+                stroke="rgba(231,236,245,.22)" stroke-width="2"/>
+          <g class="tr-dots tr-dots--dim" id="trDots2"></g>
+          <g id="regionLines"></g>
+          <g id="regionDots"></g>
+          <g id="regionLabels"></g>
+        </svg>
+        <div class="regions-side">
+          <ul class="region-list" id="regionList"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ REFERANSLAR ═══════════ -->
+    <section class="section refs" id="referanslar">
+      <div class="section-head">
+        <span class="section-tag" data-reveal>/// ÇÖZÜM ORTAKLARIMIZ</span>
+        <h2 class="section-title" data-split>Güvenen <em>Markalar</em></h2>
+      </div>
+      <div class="marquee" data-reveal>
+        <div class="marquee-track" id="marqueeA"></div>
+      </div>
+      <div class="marquee marquee--reverse" data-reveal>
+        <div class="marquee-track" id="marqueeB"></div>
+      </div>
+    </section>
+
+    <!-- ═══════════ BLOG ═══════════ -->
+    <section class="section blog" id="blog">
+      <div class="section-head">
+        <span class="section-tag" data-reveal>/// BİZDEN HABERLER</span>
+        <h2 class="section-title" data-split>Lojistik <em>Rehberi</em></h2>
+      </div>
+      <div class="blog-grid" id="blogGrid"></div>
+    </section>
+
+    <!-- ═══════════ İLETİŞİM ═══════════ -->
+    <section class="section contact" id="iletisim">
+      <div class="contact-inner">
+        <div class="contact-info">
+          <span class="section-tag" data-reveal>/// İLETİŞİM</span>
+          <h2 class="section-title" data-split>Size Nasıl <em>Yardımcı Olabiliriz?</em></h2>
+          <p class="section-sub" data-reveal>Taşınma öncesi ücretsiz keşif ve net fiyat. Gizliliğinizi korumayı taahhüt ediyoruz.</p>
+          <ul class="contact-list" data-reveal>
+            <li>
+              <span class="contact-ic">📍</span>
+              <div><strong>Adres</strong><span>Yalı Mah. Yaşar Doğu Cad. 3/1 Terme / SAMSUN</span></div>
+            </li>
+            <li>
+              <span class="contact-ic">📞</span>
+              <div><strong>Telefon</strong>
+                <span><a href="tel:05424559706">0542 455 97 06</a> · <a href="tel:05444509706">0544 450 97 06</a> · <a href="tel:05414509706">0541 450 97 06</a></span>
+              </div>
+            </li>
+            <li>
+              <span class="contact-ic">✉️</span>
+              <div><strong>E-Posta</strong><span><a href="mailto:info@aydinlojistik.com">info@aydinlojistik.com</a></span></div>
+            </li>
+          </ul>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="field">
+            <label for="fName">Ad Soyad</label>
+            <input type="text" id="fName" name="name" placeholder="Adınız Soyadınız" required>
+          </div>
+          <div class="field">
+            <label for="fPhone">Telefon</label>
+            <input type="tel" id="fPhone" name="phone" placeholder="05XX XXX XX XX" required>
+          </div>
+          <div class="field">
+            <label for="fService">Hizmet Türü</label>
+            <select id="fService" name="service">
+              <option>Evden Eve Taşımacılık</option>
+              <option>Parça Eşya Taşıma</option>
+              <option>Ofis Taşımacılığı</option>
+              <option>Konteyner Taşımacılığı</option>
+              <option>Depolama</option>
+              <option>Karayolu Taşımacılığı</option>
+              <option>Diğer</option>
+            </select>
+          </div>
+          <div class="field field--full">
+            <label for="fMsg">Mesajınız</label>
+            <textarea id="fMsg" name="message" rows="4" placeholder="Nereden nereye, ne zaman taşınmayı planlıyorsunuz?"></textarea>
+          </div>
+          <button type="submit" class="btn btn--solid btn--big btn--full" data-magnetic>
+            <span class="btn-label">Mesajı Gönder</span>
+            <span class="btn-loading" aria-hidden="true"></span>
+          </button>
+          <p class="form-ok" id="formOk" hidden>✓ Talebiniz alındı! En kısa sürede sizi arayacağız.</p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer class="footer">
+    <svg class="footer-route" viewBox="0 0 1200 60" fill="none" aria-hidden="true">
+      <path id="footerLine" d="M0 40 C 200 10 300 55 480 30 C 660 8 760 52 940 28 C 1080 10 1150 35 1200 22" stroke="#F59E0B" stroke-width="2"/>
+      <circle r="4" fill="#F59E0B" id="footerDot" opacity="0"/>
+    </svg>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-text brand-text--big">AYDIN<em>LOJİSTİK</em></span>
+        <p>"Memnuniyet Taşır" sloganıyla; K1 ve TİO belgeli, planlı ve güvenli taşımacılık.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Kurumsal</h4>
+        <a href="#hero" data-nav>Anasayfa</a>
+        <a href="#hizmetler" data-nav>Hizmetlerimiz</a>
+        <a href="#referanslar" data-nav>Referanslarımız</a>
+        <a href="#blog" data-nav>Haberler</a>
+      </div>
+      <div class="footer-col">
+        <h4>Hizmetler</h4>
+        <a href="#hizmetler" data-nav>Karayolu Taşımacılığı</a>
+        <a href="#hizmetler" data-nav>Evden Eve Taşımacılık</a>
+        <a href="#hizmetler" data-nav>Ofis Taşımacılığı</a>
+        <a href="#hizmetler" data-nav>Depolama</a>
+      </div>
+      <div class="footer-col">
+        <h4>Bize Ulaşın</h4>
+        <span>Yalı Mah. Yaşar Doğu Cad. 3/1<br>Terme / SAMSUN</span>
+        <a href="tel:05424559706">0542 455 97 06</a>
+        <a href="mailto:info@aydinlojistik.com">info@aydinlojistik.com</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Aydın Lojistik — Tüm Hakları Saklıdır.</span>
+      <span>K1 Yetki Belgesi · TİO Belgesi</span>
+    </div>
+  </footer>
+
+  <!-- Sabit iletişim butonları -->
+  <div class="floaters">
+    <a class="floater floater--wa" href="https://wa.me/905424559706" target="_blank" rel="noopener" aria-label="WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.1.8.8-3-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.1-.7l.4-.5c.1-.2.1-.3 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.9.9-1.1 2-0.9 3.2.3 1.6 1.9 3.7 3.4 4.8 1.4 1 2.6 1.3 3.5 1.3.9 0 1.7-.4 2.2-1 .4-.5.6-1 .5-1.5 0-.1-.2-.2-.5-.3z"/></svg>
+    </a>
+    <a class="floater floater--tel" href="tel:05424559706" aria-label="Telefon ile ara">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+    </a>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/MotionPathPlugin.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/split-type@0.3.4/umd/index.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
